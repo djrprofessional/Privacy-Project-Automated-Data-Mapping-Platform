@@ -1,0 +1,6 @@
+source_system,destination_system,data_categories,transfer_mechanism,vendor,cross_border
+Website,Analytics Platform,email|ip_address|device_id,API,False,True
+Analytics Platform,Data Warehouse,pseudonymous_usage_data,ETL,False,False
+CRM,Support Platform,name|email|account_id,API,True,False
+HRIS,Payroll,name|ssn|address,SFTP,True,False
+Product App,LLM Gateway,prompt_text|account_id,API,True,True
